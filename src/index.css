@@ -1,0 +1,16 @@
+/* src/index.css */
+
+/* Tailwind base styles (reset + typography) */
+@tailwind base;
+
+/* Tailwind component classes (buttons, forms, etc.) */
+@tailwind components;
+
+/* Tailwind utility classes (spacing, colors, flex, grid, etc.) */
+@tailwind utilities;
+
+/* Optional: Custom global styles */
+body {
+  @apply bg-gray-50 text-gray-800 font-sans;
+  margin: 0;
+}
